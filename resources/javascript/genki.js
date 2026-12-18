@@ -2238,7 +2238,7 @@
           '</div>'+
           '<div id="related" class="indent-block">'+
             '<h3><span class="en">Related Projects</span><span class="ja">関連のプロジェクト</span></h3>'+
-            '<a href="https://sethclydesdale.github.io/kantan-japanese/" title="Kantan Japanese"><img src="' + getPaths() + 'resources/images/kantan-img.jpg" alt="Kantan Japanese"></a><br>'+
+            '<a href="https://kantanjapanese.org/" title="Kantan Japanese"><img src="' + getPaths() + 'resources/images/kantan-img.jpg" alt="Kantan Japanese"></a><br>'+
             '<a href="https://sethclydesdale.github.io/tobira-study-resources/" title="Tobira Study Resources"><img src="' + getPaths() + 'resources/images/tobira-img.png" alt="Tobira Study Resources"></a>'+
             '<a href="https://sethclydesdale.github.io/quartet-study-resources/" title="Quartet Study Resources"><img src="' + getPaths() + 'resources/images/quartet-img.png" alt="Quartet Study Resources"></a>'+
             '<a href="https://sethclydesdale.github.io/colloquial-kansai-dictionary/" title="Colloquial Kansai Japanese"><img src="' + getPaths() + 'resources/images/kansai-img.png" alt="Colloquial Kansai Japanese"></a>'+
@@ -2999,17 +2999,17 @@
   
   
   // # SURVEY NOTICE #
-  if (storageOK && localStorage.kantanSeen != 'true') {
+  if (storageOK && localStorage.kantanSeen2 != 'true') {
     GenkiModal.open({
       title : 'Try Out Our New Project!',
       content : 
       '<p>Hello!</p>'+
       '<p>We\'re happy to announce that our successor to Genki Study Resources, Kantan Japanese, is now available! You can read about it <a href="https://ko-fi.com/post/Kantan-Japanese-is-Now-Available-O2I52AX2TN" target="_blank"><b>on Ko-Fi</b></a> or visit Kantan Japanese by clicking the banner below!</p>'+
-      '<div class="center"><a href="https://sethclydesdale.github.io/kantan-japanese/" title="Kantan Japanese"><img src="resources/images/kantan-img.jpg" alt="Kantan Japanese"></a></div>'+
+      '<div class="center"><a href="https://kantanjapanese.org" title="Kantan Japanese"><img src="' + getPaths() + 'resources/images/kantan-img.jpg" alt="Kantan Japanese"></a></div>'+
       '<p>Kan-tan looks forward to studying with you!!</p>',
 
       closeCallback : function () {
-        localStorage.kantanSeen = true;
+        localStorage.kantanSeen2 = true;
       },
       
       customSize : {

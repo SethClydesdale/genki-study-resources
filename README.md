@@ -1,7 +1,9 @@
 # IMPORTANT
 This project has been discontinued at [the request of The Japan Times](https://ko-fi.com/post/All-Exercises-for-GenkiQuartet-Study-Resources-Wi-R6R81M8LLN). If you're looking for a resource similar to this one, please check out my new project, Kantan Japanese, below!
 
-https://github.com/SethClydesdale/kantan-japanese
+**Website:** [KantanJapanese.org](https://KantanJapanese.org)
+
+[<img src="resources/images/kantan-img.jpg">](https://KantanJapanese.org)
 
 -----
 

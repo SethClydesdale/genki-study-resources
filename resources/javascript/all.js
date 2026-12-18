@@ -23,7 +23,7 @@
       msg : [
         {
           date : '11/19/26',
-          content : "Kantan Japanese is now available! <a href=\"https://sethclydesdale.github.io/kantan-japanese/\" target=\"_blank\">Click here</a> to try out the successor to Genki Study Resources!"
+          content : "Kantan Japanese is now available! <a href=\"https://kantanjapanese.org\" target=\"_blank\">Click here</a> to try out the successor to Genki Study Resources!"
         },
         
         {
